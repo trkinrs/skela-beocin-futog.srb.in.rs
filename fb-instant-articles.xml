@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title></title>
+    <link>https://pixyll.com</link>
+    <description>
+      Skela radi po ustaljenom redu vožnje
+    </description>
+    
+        
+            <item>
+                <title>Prelazak na zimsko radno vreme</title>
+                <link>https://pixyll.com/jekyll/pixyll/2014/06/10/see-pixyll-in-action/</link>
+                <content:encoded>
+                    <![CDATA[
+                    <p>Pon/Pet: 5:30 do 19:30</p>
+
+                    ]]>
+                </content:encoded>
+                <guid isPermaLink="false">/jekyll/pixyll/2014/06/10/see-pixyll-in-action/</guid>
+                <description>
+                    
+                    Od 1 Novembra do 1 Aprila je zimski raspored
+                    
+                </description>
+                <pubDate>Tue, 10 Jun 2014 12:31:19 +0000</pubDate>
+                <author>Đuro Skela</author>
+            </item>
+        
+    
+  </channel>
+</rss>
